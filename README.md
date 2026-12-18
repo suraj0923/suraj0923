@@ -1,29 +1,29 @@
 # Mohammed Suraj Shaik
 
-I build healthcare data pipelines, quality checks and predictive models. My projects use public or synthetic data.
+I work on healthcare data quality, SQL pipelines and applied machine learning. I use public and synthetic datasets to investigate practical decisions about hospital reporting and model evaluation.
 
-## Selected projects
+[Browse the portfolio](https://suraj0923.github.io/suraj0923/) · [LinkedIn](https://www.linkedin.com/in/surajshaik0907/)
 
-### [Readmission model comparison](https://github.com/suraj0923/hospital-readmission-ml)
+### [Hospital readmission](https://github.com/suraj0923/hospital-readmission-ml)
 
-Three models, 20,153 held-out encounters. Logistic regression has the highest average precision. Explore the factors behind its scores. [Explore results](https://suraj0923.github.io/hospital-readmission-ml/)
+**Would reviewing 10% of encounters catch most early returns?** The model identified 431 of 2,151 early returns in the test set. Compare calibration, precision and recall, then try a fictional encounter. [Open demo](https://suraj0923.github.io/hospital-readmission-ml/)
 
-### [Hospital data quality](https://github.com/suraj0923/healthcare-data-quality)
+### [SQL warehouse](https://github.com/suraj0923/healthcare-sql-warehouse)
 
-All 101,766 encounters passed the required checks. Optional fields tell a different story. Weight is absent for nearly 97% of encounters. [Explore results](https://suraj0923.github.io/healthcare-data-quality/)
+**How do return rates vary with prior hospital use?** Among encounters for ages 60–69, the observed gap was 12.60 percentage points. Explore the age matrix and patient bootstrap interval. [Open demo](https://suraj0923.github.io/healthcare-sql-warehouse/)
 
-### [Prior stays and early returns](https://github.com/suraj0923/healthcare-sql-warehouse)
+### [Data quality](https://github.com/suraj0923/healthcare-data-quality)
 
-Among people aged 60–69, early returns rose from 8.46% with no prior inpatient stays to 21.06% with two or more. Compare age bands below. [Explore results](https://suraj0923.github.io/healthcare-sql-warehouse/)
+**Can a batch pass validation and still be hard to use?** All 101,766 rows passed required checks, but 98,569 lacked weight. Set a threshold for reviewing optional fields. [Open demo](https://suraj0923.github.io/healthcare-data-quality/)
 
-### [Ask a hospital database](https://github.com/suraj0923/ask-your-database-ai)
+### [SQL assistant](https://github.com/suraj0923/ask-your-database-ai)
 
-Explore six supported questions. The Python assistant also displays the SQL behind each answer. [Explore results](https://suraj0923.github.io/ask-your-database-ai/)
+**Does a question keep its filters?** A North-only query now returns 300 visits instead of 525. Try supported questions or test how the parser handles an unknown filter. [Open demo](https://suraj0923.github.io/ask-your-database-ai/)
 
-### [Hospital batch reconciliation](https://github.com/suraj0923/azure-healthcare-pipeline)
+### [Data engineering](https://github.com/suraj0923/azure-healthcare-pipeline)
 
-Five input rows became three valid stays. One revision superseded an earlier record and one key failed validation. [Explore results](https://suraj0923.github.io/azure-healthcare-pipeline/)
+**Do repeated corrections inflate the totals?** After 100,000 synthetic stays and 10,000 updates, a local replay produced zero additional writes. Includes separate Azure templates. [Open demo](https://suraj0923.github.io/azure-healthcare-pipeline/)
 
-### [Payment review workload](https://github.com/suraj0923/fraud-detection-mlops)
+### [Fraud simulation](https://github.com/suraj0923/fraud-detection-mlops)
 
-Raising the review threshold from 0.10 to 0.20 cuts alerts from 1,264 to 455, but catches 121 fewer simulated frauds. [Explore results](https://suraj0923.github.io/fraud-detection-mlops/)
+**What does a 500-review budget buy?** The selected threshold flagged 487 payments and caught 177 simulated frauds. Compare alert volumes at five budgets. [Open demo](https://suraj0923.github.io/fraud-detection-mlops/)
