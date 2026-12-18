@@ -4,6 +4,10 @@ I work on healthcare data quality, SQL pipelines and applied machine learning. I
 
 [Browse the portfolio](https://suraj0923.github.io/suraj0923/) · [LinkedIn](https://www.linkedin.com/in/surajshaik0907/)
 
+## Featured analysis
+
+[Which inputs earn their place in a readmission model?](https://github.com/suraj0923/hospital-readmission-ml/blob/main/STUDY.md) Five designs, five patient-grouped folds and 400 paired bootstrap samples.
+
 ### [Hospital readmission](https://github.com/suraj0923/hospital-readmission-ml)
 
 **Would reviewing 10% of encounters catch most early returns?** The model identified 431 of 2,151 early returns in the test set. Compare calibration, precision and recall, then try a fictional encounter. [Open demo](https://suraj0923.github.io/hospital-readmission-ml/)
