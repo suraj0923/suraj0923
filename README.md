@@ -1,33 +1,53 @@
-# Mohammed Suraj Shaik
+<p align="center">
+  <img src="assets/profile-banner.svg" width="100%" alt="Mohammed Suraj Shaik | Healthcare analytics, data engineering and applied machine learning">
+</p>
 
-I work on healthcare data quality, SQL pipelines and applied machine learning. I use public and synthetic datasets to investigate practical decisions about hospital reporting and model evaluation.
+<p align="center">
+  <a href="https://suraj0923.github.io/suraj0923/"><b>Portfolio</b></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/surajshaik0907/"><b>LinkedIn</b></a> &nbsp; · &nbsp;
+  <a href="https://github.com/suraj0923?tab=repositories"><b>Projects</b></a> &nbsp; · &nbsp;
+  <a href="https://github.com/suraj0923/hospital-readmission-ml/blob/main/STUDY.md"><b>Featured Study</b></a>
+</p>
 
-[Browse the portfolio](https://suraj0923.github.io/suraj0923/) · [LinkedIn](https://www.linkedin.com/in/surajshaik0907/)
+### About Me
 
-## Featured analysis
+Hi, I’m **Suraj**. I work with hospital discharge data in Illinois. One of my favorite questions to investigate is why two reports can agree on the total number of visits but tell different stories about which patients returned to the hospital.
 
-[Which inputs earn their place in a readmission model?](https://github.com/suraj0923/hospital-readmission-ml/blob/main/STUDY.md) Five designs, five patient-grouped folds and 400 paired bootstrap samples.
+I earned my **master’s degree at the University of Memphis** and am pursuing a **Doctor of Business Administration** with a focus on AI and business intelligence. I use SQL and Python to check hospital records, study patterns in care and build reports that help people understand the numbers behind a decision.
 
-### [Hospital readmission](https://github.com/suraj0923/hospital-readmission-ml)
+My public projects use public or synthetic data. In my [hospital readmission study](https://github.com/suraj0923/hospital-readmission-ml/blob/main/STUDY.md), I compared five model designs across **101,766 encounters**. Adding demographic and medication indicators barely changed the logistic model’s average precision. That finding gave me a good reason to keep the simpler model in the demo.
 
-**Would reviewing 10% of encounters catch most early returns?** The model identified 431 of 2,151 early returns in the test set. Compare calibration, precision and recall, then try a fictional encounter. [Open demo](https://suraj0923.github.io/hospital-readmission-ml/)
+### 👨‍💻 Project Contributions
 
-### [SQL warehouse](https://github.com/suraj0923/healthcare-sql-warehouse)
+| Project | What I investigated | Tools |
+|---|---|---|
+| [Hospital Readmission](https://github.com/suraj0923/hospital-readmission-ml) · [Demo](https://suraj0923.github.io/hospital-readmission-ml/) | How many early returns could a team identify by reviewing 10% of encounters? | Python, scikit-learn, MLflow, Streamlit |
+| [Healthcare SQL Warehouse](https://github.com/suraj0923/healthcare-sql-warehouse) · [Demo](https://suraj0923.github.io/healthcare-sql-warehouse/) | How do readmission rates vary by age and prior hospital use? | SQL, SQLite, Python, DAX |
+| [Healthcare Data Quality](https://github.com/suraj0923/healthcare-data-quality) · [Demo](https://suraj0923.github.io/healthcare-data-quality/) | Can an export pass every required check while nearly 97% of weight values are missing? | Python, CSV, JSON |
+| [Hospital Data Pipeline](https://github.com/suraj0923/azure-healthcare-pipeline) · [Demo](https://suraj0923.github.io/azure-healthcare-pipeline/) | How can a pipeline apply corrected records without double-counting stays? | PySpark, SQL, Azure deployment templates |
+| [Ask a Hospital Database](https://github.com/suraj0923/ask-your-database-ai) · [Demo](https://suraj0923.github.io/ask-your-database-ai/) | Can a question become a read-only query without losing its filters? | Python, PostgreSQL, SQLite, optional Ollama |
+| [Payment Fraud Simulation](https://github.com/suraj0923/fraud-detection-mlops) · [Demo](https://suraj0923.github.io/fraud-detection-mlops/) | Which alerts get deferred when transaction volume rises and staffing stays fixed? | Python, Kafka, Docker |
 
-**How do return rates vary with prior hospital use?** Among encounters for ages 60–69, the observed gap was 12.60 percentage points. Explore the age matrix and patient bootstrap interval. [Open demo](https://suraj0923.github.io/healthcare-sql-warehouse/)
+### 🛠️ Skills & Tools
 
-### [Data quality](https://github.com/suraj0923/healthcare-data-quality)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,postgres,sqlite,sklearn,kafka,docker,git,githubactions&amp;perline=8&amp;theme=dark" alt="Python, PostgreSQL, SQLite, scikit-learn, Kafka, Docker, Git and GitHub Actions">
+</p>
 
-**Can a batch pass validation and still be hard to use?** All 101,766 rows passed required checks, but 98,569 lacked weight. Set a threshold for reviewing optional fields. [Open demo](https://suraj0923.github.io/healthcare-data-quality/)
+| Area | Technologies and methods |
+|---|---|
+| Healthcare analytics | Hospital discharge data, utilization, readmissions, payer mix |
+| Data analysis and reporting | SQL Server, Python, pandas, NumPy, Power BI, DAX |
+| Data engineering | PostgreSQL, SQLite, PySpark, Kafka, incremental loads, reconciliation |
+| Applied machine learning | scikit-learn, logistic regression, gradient boosting, SHAP, patient-grouped validation |
+| Testing and delivery | Git, GitHub Actions, Docker, MLflow, Streamlit |
 
-### [SQL assistant](https://github.com/suraj0923/ask-your-database-ai)
+### 🌱 What I’m Working On
 
-**Does a question keep its filters?** A North-only query now returns 300 visits instead of 525. Try supported questions or test how the parser handles an unknown filter. [Open demo](https://suraj0923.github.io/ask-your-database-ai/)
+- Testing how readmission estimates change when patients have multiple hospital stays.
+- Comparing the same data quality rules across SQL and Spark.
+- Evaluating when a natural language query assistant should ask for clarification.
 
-### [Data engineering](https://github.com/suraj0923/azure-healthcare-pipeline)
+### 🤝 Let’s Connect
 
-**Do repeated corrections inflate the totals?** After 100,000 synthetic stays and 10,000 updates, a local replay produced zero additional writes. Includes separate Azure templates. [Open demo](https://suraj0923.github.io/azure-healthcare-pipeline/)
-
-### [Fraud simulation](https://github.com/suraj0923/fraud-detection-mlops)
-
-**What does a 500-review budget buy?** The selected threshold flagged 487 payments and caught 177 simulated frauds. Compare alert volumes at five budgets. [Open demo](https://suraj0923.github.io/fraud-detection-mlops/)
+If you work with healthcare data, I’d love to hear which reporting or modeling problems you’re tackling. [Connect with me on LinkedIn](https://www.linkedin.com/in/surajshaik0907/) or [explore my interactive portfolio](https://suraj0923.github.io/suraj0923/).
