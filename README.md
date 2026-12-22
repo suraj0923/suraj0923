@@ -34,13 +34,17 @@ My public projects use public or synthetic data. In my [hospital readmission stu
   <img src="https://skillicons.dev/icons?i=py,postgres,sqlite,sklearn,kafka,docker,git,githubactions&amp;perline=8&amp;theme=dark" alt="Python, PostgreSQL, SQLite, scikit-learn, Kafka, Docker, Git and GitHub Actions">
 </p>
 
-| Area | Technologies and methods |
-|---|---|
-| Healthcare analytics | Hospital discharge data, utilization, readmissions, payer mix |
-| Data analysis and reporting | SQL Server, Python, pandas, NumPy, Power BI, DAX |
-| Data engineering | PostgreSQL, SQLite, PySpark, Kafka, incremental loads, reconciliation |
-| Applied machine learning | scikit-learn, logistic regression, gradient boosting, SHAP, patient-grouped and time-based validation, drift monitoring |
-| Testing and delivery | Git, GitHub Actions, Docker, MLflow, Streamlit |
+**📊 Analyze and report**<br>
+`SQL Server` `Power BI` `DAX` `pandas` `NumPy`
+
+**⚙️ Build pipelines**<br>
+`Python` `PostgreSQL` `SQLite` `PySpark` `Kafka`
+
+**🤖 Model**<br>
+`scikit-learn` `Logistic regression` `Gradient boosting` `SHAP` `Drift monitoring`
+
+**🚀 Test and ship**<br>
+`Git` `GitHub Actions` `Docker` `MLflow` `Streamlit`
 
 ### 🌱 What I’m Working On
 
