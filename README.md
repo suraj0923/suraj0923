@@ -11,11 +11,16 @@
 
 ### About Me
 
-Hi, I’m **Suraj**. I work with hospital discharge data in Illinois. One of my favorite questions to investigate is why two reports can agree on the total number of visits but tell different stories about which patients returned to the hospital.
+Hi, I’m **Suraj**. I work as a **Discharge Data Lead** at the **Illinois Department of Public Health (IDPH)**.
 
-I earned my **master’s degree at the University of Memphis** and am pursuing a **Doctor of Business Administration** with a focus on AI and business intelligence. I use SQL and Python to check hospital records, study patterns in care and build reports that help people understand the numbers behind a decision.
+I also work on the [**Illinois Hospital Report Card and Community Map**](https://healthcarereportcard.illinois.gov):
 
-My public projects use public or synthetic data. In my [hospital readmission study](https://github.com/suraj0923/hospital-readmission-ml/blob/main/STUDY.md), I compared five model designs across **101,766 encounters**. Adding demographic and medication indicators barely changed the logistic model’s average precision. That finding gave me a good reason to keep the simpler model in the first demo. A later version with richer features and nested cross-validation selected gradient boosting, although most early returns are still missed.
+- Worked on the annual data updates
+- Helped revamp the Hospital Report Card
+
+I earned my **master’s degree at the University of Memphis** and am pursuing a **Doctor of Business Administration** with a focus on AI and business intelligence.
+
+The projects below are my own, use public or made-up data and do not represent IDPH. In my [hospital readmission study](https://github.com/suraj0923/hospital-readmission-ml/blob/main/STUDY.md), I compared five model designs across **101,766 encounters**. A later version with richer features selected gradient boosting, although most early returns are still missed.
 
 ### 👨‍💻 Project Contributions
 
