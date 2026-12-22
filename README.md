@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://suraj0923.github.io/suraj0923/"><b>Portfolio</b></a> &nbsp; · &nbsp;
+  <a href="https://suraj0923.github.io/"><b>Portfolio</b></a> &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/surajshaik0907/"><b>LinkedIn</b></a> &nbsp; · &nbsp;
   <a href="https://github.com/suraj0923?tab=repositories"><b>Projects</b></a> &nbsp; · &nbsp;
   <a href="https://github.com/suraj0923/hospital-readmission-ml/blob/main/STUDY.md"><b>Featured Study</b></a>
@@ -65,4 +65,4 @@ The projects below are my own, use public or made-up data and do not represent I
 
 ### 🤝 Let’s Connect
 
-If you work with healthcare data, I’d love to hear which reporting or modeling problems you’re tackling. [Connect with me on LinkedIn](https://www.linkedin.com/in/surajshaik0907/) or [explore my interactive portfolio](https://suraj0923.github.io/suraj0923/).
+If you work with healthcare data, I’d love to hear which reporting or modeling problems you’re tackling. [Connect with me on LinkedIn](https://www.linkedin.com/in/surajshaik0907/) or [explore my interactive portfolio](https://suraj0923.github.io/).
