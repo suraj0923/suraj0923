@@ -15,18 +15,18 @@ Hi, I’m **Suraj**. I work with hospital discharge data in Illinois. One of my 
 
 I earned my **master’s degree at the University of Memphis** and am pursuing a **Doctor of Business Administration** with a focus on AI and business intelligence. I use SQL and Python to check hospital records, study patterns in care and build reports that help people understand the numbers behind a decision.
 
-My public projects use public or synthetic data. In my [hospital readmission study](https://github.com/suraj0923/hospital-readmission-ml/blob/main/STUDY.md), I compared five model designs across **101,766 encounters**. Adding demographic and medication indicators barely changed the logistic model’s average precision. That finding gave me a good reason to keep the simpler model in the demo.
+My public projects use public or synthetic data. In my [hospital readmission study](https://github.com/suraj0923/hospital-readmission-ml/blob/main/STUDY.md), I compared five model designs across **101,766 encounters**. Adding demographic and medication indicators barely changed the logistic model’s average precision. That finding gave me a good reason to keep the simpler model in the first demo. A later version with richer features and nested cross-validation selected gradient boosting, although most early returns are still missed.
 
 ### 👨‍💻 Project Contributions
 
 | Project | What I investigated | Tools |
 |---|---|---|
-| [Hospital Readmission](https://github.com/suraj0923/hospital-readmission-ml) · [Demo](https://suraj0923.github.io/hospital-readmission-ml/) | How many early returns could a team identify by reviewing 10% of encounters? | Python, scikit-learn, MLflow, Streamlit |
-| [Healthcare SQL Warehouse](https://github.com/suraj0923/healthcare-sql-warehouse) · [Demo](https://suraj0923.github.io/healthcare-sql-warehouse/) | How do readmission rates vary by age and prior hospital use? | SQL, SQLite, Python, DAX |
-| [Healthcare Data Quality](https://github.com/suraj0923/healthcare-data-quality) · [Demo](https://suraj0923.github.io/healthcare-data-quality/) | Can an export pass every required check while nearly 97% of weight values are missing? | Python, CSV, JSON |
-| [Hospital Data Pipeline](https://github.com/suraj0923/azure-healthcare-pipeline) · [Demo](https://suraj0923.github.io/azure-healthcare-pipeline/) | How can a pipeline apply corrected records without double-counting stays? | PySpark, SQL, Azure deployment templates |
-| [Ask a Hospital Database](https://github.com/suraj0923/ask-your-database-ai) · [Demo](https://suraj0923.github.io/ask-your-database-ai/) | Can a question become a read-only query without losing its filters? | Python, PostgreSQL, SQLite, optional Ollama |
-| [Payment Fraud Simulation](https://github.com/suraj0923/fraud-detection-mlops) · [Demo](https://suraj0923.github.io/fraud-detection-mlops/) | Which alerts get deferred when transaction volume rises and staffing stays fixed? | Python, Kafka, Docker |
+| [Hospital Readmission](https://github.com/suraj0923/hospital-readmission-ml) · [Demo](https://suraj0923.github.io/hospital-readmission-ml/advanced.html) | Do richer features and nested validation find more early returns? Reviewing 10% of encounters found 24.3%, up from 20.8% with eight counts. | Python, scikit-learn, MLflow, Streamlit |
+| [Healthcare SQL Warehouse](https://github.com/suraj0923/healthcare-sql-warehouse) · [Demo](https://suraj0923.github.io/healthcare-sql-warehouse/) | How do return rates differ by prior hospital use? A star schema with reconciliation checks shows a 13.04-point gap for ages 60–69 (unadjusted). | SQL, SQLite, Python, DAX |
+| [Healthcare Data Quality](https://github.com/suraj0923/healthcare-data-quality) · [Demo](https://suraj0923.github.io/healthcare-data-quality/) | Can an export pass every blocking check while nearly 97% of weight values are missing? Rules live in a config file. | Python, CSV, JSON |
+| [Hospital Data Pipeline](https://github.com/suraj0923/azure-healthcare-pipeline) · [Demo](https://suraj0923.github.io/azure-healthcare-pipeline/) | Can corrections and reloads be applied without double-counting stays? A local bronze, silver and gold pipeline on fictional data. Azure templates are not deployed. | Python, SQL, SQLite, PySpark |
+| [Ask a Hospital Database](https://github.com/suraj0923/ask-your-database-ai) · [Demo](https://suraj0923.github.io/ask-your-database-ai/) | Can a question become a safe, read-only query, and when should it be refused? Fictional data. | Python, SQLite, PostgreSQL, optional Ollama |
+| [Payment Fraud Simulation](https://github.com/suraj0923/fraud-detection-mlops) · [Demo](https://suraj0923.github.io/fraud-detection-mlops/) | What happens when fraud patterns change? In a fictional year, monitored retraining cost about 15% less than never updating the model. | Python, scikit-learn, Kafka, Docker |
 
 ### 🛠️ Skills & Tools
 
@@ -39,14 +39,14 @@ My public projects use public or synthetic data. In my [hospital readmission stu
 | Healthcare analytics | Hospital discharge data, utilization, readmissions, payer mix |
 | Data analysis and reporting | SQL Server, Python, pandas, NumPy, Power BI, DAX |
 | Data engineering | PostgreSQL, SQLite, PySpark, Kafka, incremental loads, reconciliation |
-| Applied machine learning | scikit-learn, logistic regression, gradient boosting, SHAP, patient-grouped validation |
+| Applied machine learning | scikit-learn, logistic regression, gradient boosting, SHAP, patient-grouped and time-based validation, drift monitoring |
 | Testing and delivery | Git, GitHub Actions, Docker, MLflow, Streamlit |
 
 ### 🌱 What I’m Working On
 
-- Testing how readmission estimates change when patients have multiple hospital stays.
-- Comparing the same data quality rules across SQL and Spark.
-- Evaluating when a natural language query assistant should ask for clarification.
+- Measuring how well a local Ollama model reads question wording it has not seen.
+- Deploying and testing the Azure pipeline templates.
+- Running the same data quality rules in SQL and Spark.
 
 ### 🤝 Let’s Connect
 
