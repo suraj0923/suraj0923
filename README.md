@@ -1,43 +1,85 @@
 <p align="center">
-  <img src="assets/profile-banner.svg" width="100%" alt="Mohammed Suraj Shaik | Healthcare analytics, data engineering and applied machine learning">
+  <img src="assets/profile-banner.svg" width="100%" alt="Mohammed Suraj Shaik, Discharge Data Lead at the Illinois Department of Public Health">
 </p>
 
 <p align="center">
-  <a href="https://suraj0923.github.io/"><b>Portfolio</b></a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/surajshaik0907/"><b>LinkedIn</b></a> &nbsp; · &nbsp;
-  <a href="https://github.com/suraj0923?tab=repositories"><b>Projects</b></a> &nbsp; · &nbsp;
-  <a href="https://github.com/suraj0923/hospital-readmission-ml/blob/main/STUDY.md"><b>Featured Study</b></a>
+  <img src="assets/typing.svg" width="80%" alt="I turn hospital data into answers people can trust.">
 </p>
 
-### About Me
+<p align="center">
+  <a href="https://suraj0923.github.io/"><b>🌐 Portfolio</b></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/surajshaik0907/"><b>💼 LinkedIn</b></a> &nbsp;·&nbsp; <a href="https://healthcarereportcard.illinois.gov"><b>🏥 Hospital Report Card</b></a> &nbsp;·&nbsp; <a href="https://github.com/suraj0923/hospital-readmission-ml/blob/main/STUDY.md"><b>📄 Featured study</b></a>
+</p>
 
-Hi, I’m **Suraj**. I work as a **Discharge Data Lead** at the **Illinois Department of Public Health (IDPH)**.
+## 👋 About me
 
-I also work on the [**Illinois Hospital Report Card and Community Map**](https://healthcarereportcard.illinois.gov):
+I work as a **Discharge Data Lead** at the **Illinois Department of Public Health (IDPH)**. I also work on the [**Illinois Hospital Report Card and Community Map**](https://healthcarereportcard.illinois.gov).
+
+<details>
+<summary><b>What I’ve done on the Report Card</b></summary>
+<br>
 
 - Worked on the annual data updates
 - Helped revamp the Hospital Report Card
 
-I earned my **master’s degree at the University of Memphis** and am pursuing a **Doctor of Business Administration** with a focus on AI and business intelligence.
+</details>
 
-The projects below are my own, use public or made-up data and do not represent IDPH. In my [hospital readmission study](https://github.com/suraj0923/hospital-readmission-ml/blob/main/STUDY.md), I compared five model designs across **101,766 encounters**. A later version with richer features selected gradient boosting, although most early returns are still missed.
+<details>
+<summary><b>Education</b></summary>
+<br>
 
-### 👨‍💻 Project Contributions
+- **Master’s degree**, University of Memphis
+- **Doctor of Business Administration** (in progress), AI and business intelligence
 
-| Project | What I investigated | Tools |
-|---|---|---|
-| [Hospital Readmission](https://github.com/suraj0923/hospital-readmission-ml) · [Demo](https://suraj0923.github.io/hospital-readmission-ml/advanced.html) | Do richer features and nested validation find more early returns? Reviewing 10% of encounters found 24.3%, up from 20.8% with eight counts. | Python, scikit-learn, MLflow, Streamlit |
-| [Healthcare SQL Warehouse](https://github.com/suraj0923/healthcare-sql-warehouse) · [Demo](https://suraj0923.github.io/healthcare-sql-warehouse/) | How do return rates differ by prior hospital use? A star schema with reconciliation checks shows a 13.04-point gap for ages 60–69 (unadjusted). | SQL, SQLite, Python, DAX |
-| [Healthcare Data Quality](https://github.com/suraj0923/healthcare-data-quality) · [Demo](https://suraj0923.github.io/healthcare-data-quality/) | Can an export pass every blocking check while nearly 97% of weight values are missing? Rules live in a config file. | Python, CSV, JSON |
-| [Hospital Data Pipeline](https://github.com/suraj0923/azure-healthcare-pipeline) · [Demo](https://suraj0923.github.io/azure-healthcare-pipeline/) | Can corrections and reloads be applied without double-counting stays? A local bronze, silver and gold pipeline on fictional data. Azure templates are not deployed. | Python, SQL, SQLite, PySpark |
-| [Ask a Hospital Database](https://github.com/suraj0923/ask-your-database-ai) · [Demo](https://suraj0923.github.io/ask-your-database-ai/) | Can a question become a safe, read-only query, and when should it be refused? Fictional data. | Python, SQLite, PostgreSQL, optional Ollama |
-| [Payment Fraud Simulation](https://github.com/suraj0923/fraud-detection-mlops) · [Demo](https://suraj0923.github.io/fraud-detection-mlops/) | What happens when fraud patterns change? In a fictional year, monitored retraining cost about 15% less than never updating the model. | Python, scikit-learn, Kafka, Docker |
+</details>
 
-### 🛠️ Skills & Tools
+## 🚀 Projects
+
+<p align="center"><i>Click a card to open its live demo.</i></p>
+
+<table>
+<tr>
+<td width="50%" align="center">
+<a href="https://suraj0923.github.io/hospital-readmission-ml/advanced.html"><img src="assets/card-readmission.svg" width="100%" alt="hospital-readmission-ml: open live demo"></a><br>
+<a href="https://github.com/suraj0923/hospital-readmission-ml">View code</a>
+</td>
+<td width="50%" align="center">
+<a href="https://suraj0923.github.io/healthcare-sql-warehouse/"><img src="assets/card-warehouse.svg" width="100%" alt="healthcare-sql-warehouse: open live demo"></a><br>
+<a href="https://github.com/suraj0923/healthcare-sql-warehouse">View code</a>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+<a href="https://suraj0923.github.io/healthcare-data-quality/"><img src="assets/card-quality.svg" width="100%" alt="healthcare-data-quality: open live demo"></a><br>
+<a href="https://github.com/suraj0923/healthcare-data-quality">View code</a>
+</td>
+<td width="50%" align="center">
+<a href="https://suraj0923.github.io/ask-your-database-ai/"><img src="assets/card-assistant.svg" width="100%" alt="ask-your-database-ai: open live demo"></a><br>
+<a href="https://github.com/suraj0923/ask-your-database-ai">View code</a>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+<a href="https://suraj0923.github.io/azure-healthcare-pipeline/"><img src="assets/card-pipeline.svg" width="100%" alt="azure-healthcare-pipeline: open live demo"></a><br>
+<a href="https://github.com/suraj0923/azure-healthcare-pipeline">View code</a>
+</td>
+<td width="50%" align="center">
+<a href="https://suraj0923.github.io/fraud-detection-mlops/"><img src="assets/card-fraud.svg" width="100%" alt="fraud-detection-mlops: open live demo"></a><br>
+<a href="https://github.com/suraj0923/fraud-detection-mlops">View code</a>
+</td>
+</tr>
+</table>
+
+<sub>These are my own projects. They use public or made-up data, are for learning and do not represent IDPH.</sub>
+
+## 🛠️ Skills & Tools
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,postgres,sqlite,sklearn,kafka,docker,git,githubactions&amp;perline=8&amp;theme=dark" alt="Python, PostgreSQL, SQLite, scikit-learn, Kafka, Docker, Git and GitHub Actions">
 </p>
+
+<details>
+<summary><b>See the full list</b></summary>
+<br>
 
 **📊 Business intelligence and reporting**<br>
 `Power BI` `Tableau` `DAX` `Power Query` `Excel` `SSRS` `Dashboards` `KPI reporting`
@@ -57,12 +99,18 @@ The projects below are my own, use public or made-up data and do not represent I
 **🚀 Test and ship**<br>
 `Git` `GitHub Actions` `Docker` `Streamlit`
 
-### 🌱 What I’m Working On
+</details>
+
+<details>
+<summary><b>🌱 What I’m working on</b></summary>
+<br>
 
 - Measuring how well a local Ollama model reads question wording it has not seen.
 - Deploying and testing the Azure pipeline templates.
 - Running the same data quality rules in SQL and Spark.
 
-### 🤝 Let’s Connect
+</details>
+
+## 🤝 Let’s connect
 
 If you work with healthcare data, I’d love to hear which reporting or modeling problems you’re tackling. [Connect with me on LinkedIn](https://www.linkedin.com/in/surajshaik0907/) or [explore my interactive portfolio](https://suraj0923.github.io/).
