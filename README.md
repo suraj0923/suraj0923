@@ -34,17 +34,23 @@ My public projects use public or synthetic data. In my [hospital readmission stu
   <img src="https://skillicons.dev/icons?i=py,postgres,sqlite,sklearn,kafka,docker,git,githubactions&amp;perline=8&amp;theme=dark" alt="Python, PostgreSQL, SQLite, scikit-learn, Kafka, Docker, Git and GitHub Actions">
 </p>
 
-**📊 Analyze and report**<br>
-`SQL Server` `Power BI` `DAX` `pandas` `NumPy`
+**📊 Business intelligence and reporting**<br>
+`Power BI` `Tableau` `DAX` `Power Query` `Excel` `SSRS` `Dashboards` `KPI reporting`
 
-**⚙️ Build pipelines**<br>
-`Python` `PostgreSQL` `SQLite` `PySpark` `Kafka`
+**🗄️ Databases and querying**<br>
+`SQL Server` `T-SQL` `PostgreSQL` `SQLite` `Data modeling` `Star schema`
 
-**🤖 Model**<br>
-`scikit-learn` `Logistic regression` `Gradient boosting` `SHAP` `Drift monitoring`
+**🧮 Analysis**<br>
+`Python` `pandas` `NumPy` `Statistics` `Data cleaning` `Data quality checks`
+
+**⚙️ Data engineering**<br>
+`ETL` `PySpark` `Kafka` `Azure Data Factory` `Databricks` `Incremental loads` `Reconciliation`
+
+**🤖 Machine learning**<br>
+`scikit-learn` `Logistic regression` `Gradient boosting` `SHAP` `MLflow` `Drift monitoring`
 
 **🚀 Test and ship**<br>
-`Git` `GitHub Actions` `Docker` `MLflow` `Streamlit`
+`Git` `GitHub Actions` `Docker` `Streamlit`
 
 ### 🌱 What I’m Working On
 
